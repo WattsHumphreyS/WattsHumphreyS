@@ -2,7 +2,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=210&section=header&text=Jose%20Rivera&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Watts%20S.%20Humphrey&descAlignY=58&descSize=22" alt="Jose Rivera — Watts S. Humphrey"/>
   <h3>Software Engineering Student &amp; Developer</h3>
   <p>Software Architecture · Backend · Mobile Development</p>
-  <a href="https://github.com/Apache-Mapach3"><img src="https://img.shields.io/badge/GitHub-Apache--Mapach3-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/WattsHumphreyS"><img src="https://img.shields.io/badge/GitHub-WattsHumphreyS-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 </div>
 
 ## 👨🏻‍💻 About Me
@@ -45,22 +45,22 @@ I'm Jose Rivera, also known as **Watts S. Humphrey** on this profile. I'm a Soft
 
 | Project | Focus |
 | --- | --- |
-| [PulseLine](https://github.com/Apache-Mapach3/PulseLine) | Application development |
-| [Users Management](https://github.com/Apache-Mapach3/users-management-spring-boot-hexagonal-ddd) | Spring Boot, hexagonal architecture and DDD |
-| [ConverterMP3](https://github.com/Apache-Mapach3/ConverterMP3) | Python desktop application |
-| [SistemaGestionDomicilios](https://github.com/Apache-Mapach3/SistemaGestionDomicilios) | Java and data structures |
+| [PulseLine](https://github.com/WattsHumphreyS/PulseLine) | Application development |
+| [Users Management](https://github.com/WattsHumphreyS/users-management-spring-boot-hexagonal-ddd) | Spring Boot, hexagonal architecture and DDD |
+| [ConverterMP3](https://github.com/WattsHumphreyS/ConverterMP3) | Python desktop application |
+| [SistemaGestionDomicilios](https://github.com/WattsHumphreyS/SistemaGestionDomicilios) | Java and data structures |
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Apache-Mapach3&theme=algolia" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Apache-Mapach3&theme=algolia" alt="Repositories by language"/>
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Apache-Mapach3&theme=algolia" alt="GitHub contribution activity"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WattsHumphreyS&theme=algolia" alt="GitHub statistics"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WattsHumphreyS&theme=algolia" alt="Repositories by language"/>
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WattsHumphreyS&theme=algolia" alt="GitHub contribution activity"/>
 </div>
 
 ## 🤝 Connect with Me
 
 <div align="center">
-  <a href="https://github.com/Apache-Mapach3"><img src="https://img.shields.io/badge/GitHub-Apache--Mapach3-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
+  <a href="https://github.com/WattsHumphreyS"><img src="https://img.shields.io/badge/GitHub-WattsHumphreyS-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" alt=""/>
 </div>
